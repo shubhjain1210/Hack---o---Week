@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>To Do List</h2>
+
+<input id="task">
+<button onclick="add()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+function add(){
+let li=document.createElement("li");
+li.innerText=document.getElementById("task").value;
+document.getElementById("list").appendChild(li);
+}
+</script>
+
+</body>
+</html>
+

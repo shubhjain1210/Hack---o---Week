@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<style>
+img {width:150px; cursor:pointer;}
+#preview {width:300px;}
+</style>
+<body>
+
+<h2>Gallery</h2>
+
+<img src="https://via.placeholder.com/150" onclick="show(this)">
+<img src="https://via.placeholder.com/150/0000FF" onclick="show(this)">
+
+<br><br>
+<img id="preview">
+
+<script>
+function show(img){
+document.getElementById("preview").src=img.src;
+}
+</script>
+
+</body>
+</html>
